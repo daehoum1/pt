@@ -1,0 +1,141 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{hinton2015}
+G.~Hinton, O.~Vinyals, J.~Dean, Distilling the knowledge in a neural network, arXiv preprint arXiv:1503.02531 (2015).
+
+\bibitem{gupta2016}
+S.~Gupta, J.~Hoffman, J.~Malik, Cross modal distillation for supervision transfer, in: Proceedings of the IEEE conference on computer vision and pattern recognition, 2016, pp. 2827--2836.
+
+\bibitem{abbaspourazad2024wearable}
+S.~Abbaspourazad, A.~Mishra, J.~Futoma, A.~C. Miller, I.~Shapiro, Wearable accelerometer foundation models for health via knowledge distillation, arXiv preprint arXiv:2412.11276 (2024).
+
+\bibitem{wu2026teaching}
+Z.~Wu, Z.~Gao, Y.~Wang, G.~Y. Lip, B.~H. Kirmani, Y.~Zheng, Teaching {PPG} how not who: Fixed-effects distillation from {ECG}, arXiv preprint arXiv:2610.10662 (2026).
+
+\bibitem{johnson2019}
+A.~E. Johnson, T.~J. Pollard, S.~J. Berkowitz, N.~R. Greenbaum, M.~P. Lungren, C.-y. Deng, R.~G. Mark, S.~Horng, {MIMIC-CXR}, a de-identified publicly available database of chest radiographs with free-text reports, Scientific data 6~(1) (2019) 317.
+
+\bibitem{chan2024capture}
+S.~Chan, Y.~Hang, C.~Tong, A.~Acquah, A.~Schonfeldt, J.~Gershuny, A.~Doherty, {CAPTURE-24}: A large dataset of wrist-worn activity tracker data collected in the wild for human activity recognition, Scientific Data 11~(1) (2024) 1135.
+
+\bibitem{jo2026whether}
+D.~U. Jo, D.~Um, Whether to distill across modalities: An exact gain identity and a decision rule, arXiv preprint arXiv:2612.33771 (2026).
+
+\bibitem{saeb2017need}
+S.~Saeb, L.~Lonini, A.~Jayaraman, D.~C. Mohr, K.~P. Kording, The need to approximate the use-case in clinical machine learning, GigaScience 6~(5) (2017) gix019.
+
+\bibitem{vapnik2009}
+V.~Vapnik, A.~Vashist, A new learning paradigm: Learning using privileged information, Neural networks 22~(5-6) (2009) 544--557.
+
+\bibitem{lopez-paz-2016}
+D.~Lopez-Paz, L.~Bottou, B.~Sch{\"o}lkopf, V.~Vapnik, \href{https://arxiv.org/abs/1511.03643}{Unifying distillation and privileged information}, in: International Conference on Learning Representations (ICLR), 2016.
+\newline\urlprefix\url{https://arxiv.org/abs/1511.03643}
+
+\bibitem{xue2023modality}
+Z.~Xue, Z.~Gao, S.~Ren, H.~Zhao, The modality focusing hypothesis: Towards understanding crossmodal knowledge distillation, in: International Conference on Learning Representations (ICLR), 2023.
+\newblock \href {https://doi.org/10.48550/arXiv.2206.06487} {\path{doi:10.48550/arXiv.2206.06487}}.
+
+\bibitem{cch2025}
+R.~Xie, Y.~Xu, G.~Sanguinetti, Information-theoretic criteria for knowledge distillation in multimodal learning, arXiv preprint arXiv:2510.13182 (2025).
+
+\bibitem{kwon2026}
+O.-R. Kwon, D.~Ham, Black-box knowledge transfer across distinct feature sets, arXiv preprint arXiv:2608.12403 (2026).
+
+\bibitem{ding2026}
+R.~Ding, M.~Yang, N.~Zheng, Selective transfer learning of cross-modality distillation for monocular {3D} object detection, IEEE Transactions on Circuits and Systems for Video Technology 34~(10) (2024) 9925--9938.
+
+\bibitem{yang2022toward}
+S.~Yang, S.~Sanghavi, H.~Rahmanian, J.~Bakus, V.~SVN, Toward understanding privileged features distillation in learning-to-rank, Advances in Neural Information Processing Systems 35 (2022) 26658--26670.
+
+\bibitem{shi2026coupled}
+J.~Shi, O.~Hagrass, J.~M. Klusowski, Coupled training with privileged information and unlabeled data, in: International Conference on Machine Learning (ICML), 2026, arXiv:2605.23268, doi:10.48550/arXiv.2605.23268.
+
+\bibitem{huo2024c}
+F.~Huo, W.~Xu, J.~Guo, H.~Wang, S.~Guo, {C$^2$KD}: Bridging the modality gap for cross-modal knowledge distillation, in: 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), IEEE, 2024, pp. 16006--16015.
+
+\bibitem{hou2026}
+B.~Hou, R.~Li, Y.~Zhu, H.~Liu, L.~Yu, Y.~Wang, {BioKD}: Selective physiology-to-video knowledge distillation via reliability gate for emotion recognition, arXiv preprint arXiv:2608.06023 (2026).
+
+\bibitem{zhao2022}
+B.~Zhao, Q.~Cui, R.~Song, Y.~Qiu, J.~Liang, Decoupled knowledge distillation, in: 2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), IEEE, 2022, pp. 11943--11952.
+
+\bibitem{huang2022}
+T.~Huang, S.~You, F.~Wang, C.~Qian, C.~Xu, Knowledge distillation from a stronger teacher, Advances in neural information processing systems 35 (2022) 33716--33727.
+
+\bibitem{sun2024}
+S.~Sun, W.~Ren, J.~Li, R.~Wang, X.~Cao, Logit standardization in knowledge distillation, in: 2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), IEEE, 2024, pp. 15731--15740.
+
+\bibitem{zheng2024}
+K.~Zheng, E.-H. Yang, Knowledge distillation based on transformed teacher matching, in: International Conference on Learning Representations, Vol. 2024, 2024, pp. 44963--44979.
+
+\bibitem{bassam2025}
+E.~Bassam, D.~Zhu, K.~Bian, {PLD}: A choice-theoretic list-wise knowledge distillation, Advances in Neural Information Processing Systems 38 (2026) 136090--136112.
+
+\bibitem{das2023understanding}
+R.~Das, S.~Sanghavi, Understanding self-distillation in the presence of label noise, in: International Conference on Machine Learning, PMLR, 2023, pp. 7102--7140.
+
+\bibitem{borup2021even}
+K.~Borup, L.~N. Andersen, Even your teacher needs guidance: Ground-truth targets dampen regularization imposed by self-distillation, Advances in Neural Information Processing Systems 34 (2021) 5316--5327.
+
+\bibitem{angelopoulos2023}
+A.~N. Angelopoulos, J.~C. Duchi, T.~Zrnic, {PPI++}: Efficient prediction-powered inference, arXiv preprint arXiv:2311.01453 (2023).
+
+\bibitem{green1991james}
+E.~J. Green, W.~E. Strawderman, A {James-Stein} type estimator for combining unbiased and possibly biased estimators, Journal of the American Statistical Association 86~(416) (1991) 1001--1006.
+
+\bibitem{chen2015data}
+A.~Chen, A.~B. Owen, M.~Shi, Data enriched linear regression, Electronic Journal of Statistics 9~(1) (2015) 1078--1112.
+
+\bibitem{li2022transfer}
+S.~Li, T.~T. Cai, H.~Li, Transfer learning for high-dimensional linear regression: Prediction, estimation and minimax optimality, Journal of the Royal Statistical Society Series B: Statistical Methodology 84~(1) (2022) 149--173.
+
+\bibitem{rabinowicz2022cross}
+A.~Rabinowicz, S.~Rosset, Cross-validation for correlated data, Journal of the American Statistical Association 117~(538) (2022) 718--731.
+
+\bibitem{wolpert1992stacked}
+D.~H. Wolpert, Stacked generalization, Neural networks 5~(2) (1992) 241--259.
+
+\bibitem{breiman1996stacked}
+L.~Breiman, Stacked regressions, Machine learning 24~(1) (1996) 49--64.
+
+\bibitem{ren2025cross}
+B.~Ren, P.~Patil, F.~Dominici, G.~Parmigiani, L.~Trippa, Cross-validation approaches for multi-study predictions, Electronic Journal of Statistics 19~(2) (2025) 4914--4938.
+
+\bibitem{anguita2013}
+D.~Anguita, A.~Ghio, L.~Oneto, X.~Parra, J.~L. Reyes-Ortiz, et~al., A public domain dataset for human activity recognition using smartphones, in: ESANN, Vol.~3, 2013, pp. 3--4.
+
+\bibitem{reiss2012creating}
+A.~Reiss, D.~Stricker, Creating and benchmarking a new dataset for physical activity monitoring, in: Proceedings of the 5th international conference on pervasive technologies related to assistive environments, 2012, pp. 1--8.
+
+\bibitem{reiss2019deep}
+A.~Reiss, I.~Indlekofer, P.~Schmidt, K.~Van~Laerhoven, Deep {PPG}: Large-scale heart rate estimation with convolutional neural networks, Sensors 19~(14) (2019) 3079.
+
+\bibitem{livingstone2018}
+S.~R. Livingstone, F.~A. Russo, The {Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS)}: A dynamic, multimodal set of facial and vocal expressions in {North American English}, PLoS ONE 13~(5) (2018) e0196391.
+
+\bibitem{Tsanas2010Accurate}
+A.~Tsanas, M.~A. Little, P.~E. McSharry, L.~O. Ramig, Accurate telemonitoring of {Parkinson's} disease progression by noninvasive speech tests, IEEE Transactions on Biomedical Engineering 57~(4) (2010) 884--893.
+\newblock \href {https://doi.org/10.1109/TBME.2009.2036000} {\path{doi:10.1109/TBME.2009.2036000}}.
+
+\bibitem{breiman2001random}
+L.~Breiman, Random forests, Machine learning 45~(1) (2001) 5--32.
+
+\bibitem{li2025mst}
+H.~Li, P.~Yang, J.~Chen, L.~Dong, Y.~Chen, Q.~Wang, {MST-Distill}: Mixture of specialized teachers for cross-modal knowledge distillation, in: Proceedings of the 33rd ACM International Conference on Multimedia, 2025, pp. 1588--1597.
+
+\bibitem{radford2021learning}
+A.~Radford, J.~W. Kim, C.~Hallacy, A.~Ramesh, G.~Goh, S.~Agarwal, G.~Sastry, A.~Askell, P.~Mishkin, J.~Clark, G.~Krueger, I.~Sutskever, \href{https://proceedings.mlr.press/v139/radford21a/radford21a.pdf}{Learning transferable visual models from natural language supervision}, in: Proceedings of the 38th International Conference on Machine Learning, Vol. 139 of Proceedings of Machine Learning Research, PMLR, 2021, pp. 8748--8763.
+\newline\urlprefix\url{https://proceedings.mlr.press/v139/radford21a/radford21a.pdf}
+
+\bibitem{sellergren2025medgemma}
+A.~Sellergren, S.~Kazemzadeh, T.~Jaroensri, A.~Kiraly, M.~Traverse, T.~Kohlberger, S.~Xu, F.~Jamil, C.~Hughes, C.~Lau, et~al., {MedGemma} technical report, arXiv preprint arXiv:2507.05201 (2025).
+
+\bibitem{alsentzer2019publicly}
+E.~Alsentzer, J.~Murphy, W.~Boag, W.-H. Weng, D.~Jindi, T.~Naumann, M.~McDermott, Publicly available clinical {BERT} embeddings, in: Proceedings of the 2nd clinical natural language processing workshop, 2019, pp. 72--78.
+
+\end{thebibliography}

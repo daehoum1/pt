@@ -1,0 +1,7 @@
+Highlights
+
+- Cross-modal distillation is studied with labels from only a few subjects.
+- The gain of distillation is analyzed for labels correlated within a subject.
+- Cross-validation over samples is shown to underestimate the distillation weight.
+- Students with different weights are combined by predictions for left-out subjects.
+- The proposed method reduces the error on unseen subjects across six datasets.

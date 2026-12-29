@@ -1,0 +1,619 @@
+% References for the cross-modal distillation paper.
+% Original citation keys are retained. Bibliographic audit date: 2026-09-20.
+% A verified MFH reference (xue2023) is added for the revised Related work.
+
+% ---------------------------------------------------------------- distillation
+@article{hinton2015,
+  title={Distilling the knowledge in a neural network},
+  author={Hinton, Geoffrey and Vinyals, Oriol and Dean, Jeff},
+  journal={arXiv preprint arXiv:1503.02531},
+  year={2015}
+}
+
+@inproceedings{romero2015,
+  title={{FitNets}: Hints for thin deep nets},
+  author={Romero, Adriana and Ballas, Nicolas and Kahou, Samira Ebrahimi and
+          Chassang, Antoine and Gatta, Carlo and Bengio, Yoshua},
+  booktitle={Proceedings of the International Conference on Learning Representations (ICLR)},
+  year={2015}
+}
+
+@article{tian2020,
+  title={Contrastive representation distillation},
+  author={Tian, Yonglong and Krishnan, Dilip and Isola, Phillip},
+  journal={arXiv preprint arXiv:1910.10699},
+  year={2019}
+}
+
+@article{stanton2021,
+  title={Does knowledge distillation really work?},
+  author={Stanton, Samuel and Izmailov, Pavel and Kirichenko, Polina and Alemi, Alexander A and Wilson, Andrew G},
+  journal={Advances in neural information processing systems},
+  volume={34},
+  pages={6906--6919},
+  year={2021}
+}
+
+@inproceedings{cho2019,
+  title={On the efficacy of knowledge distillation},
+  author={Cho, Jang Hyun and Hariharan, Bharath},
+  booktitle={2019 IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages={4793--4801},
+  year={2019},
+  organization={IEEE}
+}
+
+@inproceedings{mirzadeh2020,
+  title={Improved knowledge distillation via teacher assistant},
+  author={Mirzadeh, Seyed Iman and Farajtabar, Mehrdad and Li, Ang and Levine, Nir and Matsukawa, Akihiro and Ghasemzadeh, Hassan},
+  booktitle={Proceedings of the AAAI conference on artificial intelligence},
+  volume={34},
+  number={04},
+  pages={5191--5198},
+  year={2020}
+}
+
+
+% ------------------------------------------------- statistical views of the KD loss
+
+@inproceedings{menon2021,
+  title={A statistical perspective on distillation},
+  author={Menon, Aditya K and Rawat, Ankit Singh and Reddi, Sashank and Kim, Seungyeon and Kumar, Sanjiv},
+  booktitle={International Conference on Machine Learning},
+  pages={7632--7642},
+  year={2021},
+  organization={PMLR}
+}
+
+@article{dao2021,
+  title={Knowledge distillation as semiparametric inference},
+  author={Dao, Tri and Kamath, Govinda M and Syrgkanis, Vasilis and Mackey, Lester},
+  journal={arXiv preprint arXiv:2104.09732},
+  year={2021}
+}
+
+@article{safaryan2023,
+  title={Knowledge distillation performs partial variance reduction},
+  author={Safaryan, Mher and Peste, Alexandra and Alistarh, Dan},
+  journal={Advances in Neural Information Processing Systems},
+  volume={36},
+  pages={75229--75258},
+  year={2023}
+}
+
+@article{zhou2021,
+  title={Rethinking soft labels for knowledge distillation: A bias-variance tradeoff perspective},
+  author={Zhou, Helong and Song, Liangchen and Chen, Jiajie and Zhou, Ye and Wang, Guoli and Yuan, Junsong and Zhang, Qian},
+  journal={arXiv preprint arXiv:2102.00650},
+  year={2021}
+}
+
+
+% ------------------------------------------------------ reweighted KD objectives
+
+@inproceedings{zhao2022,
+  title={Decoupled knowledge distillation},
+  author={Zhao, Borui and Cui, Quan and Song, Renjie and Qiu, Yiyu and Liang, Jiajun},
+  booktitle={2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages={11943--11952},
+  year={2022},
+  organization={IEEE}
+}
+
+@article{huang2022,
+  title={Knowledge distillation from a stronger teacher},
+  author={Huang, Tao and You, Shan and Wang, Fei and Qian, Chen and Xu, Chang},
+  journal={Advances in neural information processing systems},
+  volume={35},
+  pages={33716--33727},
+  year={2022}
+}
+
+@inproceedings{li2023,
+  title={Curriculum temperature for knowledge distillation},
+  author={Li, Zheng and Li, Xiang and Yang, Lingfeng and Zhao, Borui and Song, Renjie and Luo, Lei and Li, Jun and Yang, Jian},
+  booktitle={Proceedings of the AAAI conference on artificial intelligence},
+  volume={37},
+  number={2},
+  pages={1504--1512},
+  year={2023}
+}
+
+@inproceedings{sun2024,
+  title={Logit standardization in knowledge distillation},
+  author={Sun, Shangquan and Ren, Wenqi and Li, Jingzhi and Wang, Rui and Cao, Xiaochun},
+  booktitle={2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages={15731--15740},
+  year={2024},
+  organization={IEEE}
+}
+
+
+
+% --------------------------------------- cross-modal transfer and privileged info
+
+@inproceedings{gupta2016,
+  title={Cross modal distillation for supervision transfer},
+  author={Gupta, Saurabh and Hoffman, Judy and Malik, Jitendra},
+  booktitle={Proceedings of the IEEE conference on computer vision and pattern recognition},
+  pages={2827--2836},
+  year={2016}
+}
+
+@inproceedings{lopez-paz-2016,
+  author    = {Lopez-Paz, David and Bottou, Leon and Sch{\"o}lkopf, Bernhard and Vapnik, Vladimir},
+  title     = {Unifying distillation and privileged information},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2016},
+  url       = {https://arxiv.org/abs/1511.03643}
+}
+
+@article{vapnik2009,
+  title={A new learning paradigm: Learning using privileged information},
+  author={Vapnik, Vladimir and Vashist, Akshay},
+  journal={Neural networks},
+  volume={22},
+  number={5-6},
+  pages={544--557},
+  year={2009},
+  publisher={Elsevier}
+}
+
+@article{kwon2026,
+  title={Black-Box Knowledge Transfer across Distinct Feature Sets},
+  author={Kwon, Oh-Ran and Ham, Daeyoung},
+  journal={arXiv preprint arXiv:2608.12403},
+  year={2026}
+}
+
+
+% ------------------------------------- criteria proposed for the same decision
+
+@article{ntdh2024,
+  title={Non-target divergence hypothesis: Toward understanding domain gaps in cross-modal knowledge distillation},
+  author={Chen, Yilong and Xu, Zongyi and Huang, Xiaoshui and Zhao, Shanshan and Jiang, Xinqi and Gao, Xinyu and Gao, Xinbo},
+  journal={arXiv preprint arXiv:2409.02438},
+  year={2024}
+}
+
+@article{cch2025,
+  title={Information-Theoretic Criteria for Knowledge Distillation in Multimodal Learning},
+  author={Xie, Rongrong and Xu, Yizhou and Sanguinetti, Guido},
+  journal={arXiv preprint arXiv:2510.13182},
+  year={2025}
+}
+
+@article{ratio2026,
+  title={How to Choose Your Teacher for Fine Grained Image Recognition},
+  author={Gosal, Oswin and Rios, Edwin Arkel and Surya, Augusto Christian and Mikael, Fernando and Lai, Bo-Cheng and Hu, Min-Chun},
+  journal={arXiv preprint arXiv:2605.15689},
+  year={2026}
+}
+
+@inproceedings{panigrahi2026,
+  title={In good GRACEs: Principled teacher selection for knowledge distillation},
+  author={Panigrahi, Abhishek and Liu, Bingbin and Malladi, Sadhika and Kakade, Sham and Goel, Surbhi},
+  booktitle={International Conference on Learning Representations},
+  volume={2026},
+  pages={54779--54822},
+  year={2026}
+}
+
+
+% --------------------------------- contemporaneous work on the same premise
+
+@article{lee2026,
+  title={Toward Understanding Adversarial Distillation: Why Robust Teachers Fail},
+  author={Lee, Hongsin and Chung, Hye Won},
+  journal={arXiv preprint arXiv:2605.21999},
+  year={2026}
+}
+
+@inproceedings{yang2026,
+  title={Which Reasoning Trajectories Teach Students to Reason Better? A Simple Metric of Informative Alignment},
+  author={Yang, Yuming and Lai, Mingyoung and Zhao, Wanxu and Fan, Xiaoran and Xi, Zhiheng and Wu, Mingqi and Huang, Chiyue and Zhao, Jun and Lv, Haijun and Tong, Jian and others},
+  booktitle={Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  pages={42123--42150},
+  year={2026}
+}
+
+@article{lu2026,
+  title={Strong Teacher Not Needed? On Distillation in LLM Pretraining},
+  author={Lu, Taiming and Liu, Zhuang},
+  journal={arXiv preprint arXiv:2605.23857},
+  year={2026}
+}
+
+% Citation key retained for project compatibility; the journal article was published in 2024.
+@article{ding2026,
+  title={Selective transfer learning of cross-modality distillation for monocular {3D} object detection},
+  author={Ding, Rui and Yang, Meng and Zheng, Nanning},
+  journal={IEEE Transactions on Circuits and Systems for Video Technology},
+  volume={34},
+  number={10},
+  pages={9925--9938},
+  year={2024},
+  publisher={IEEE}
+}
+
+@article{hou2026,
+  title={{BioKD}: Selective Physiology-to-Video Knowledge Distillation via Reliability Gate for Emotion Recognition},
+  author={Hou, Bojing and Li, Ruohao and Zhu, Yitong and Liu, Hongjun and Yu, Luwen and Wang, Yuyang},
+  journal={arXiv preprint arXiv:2608.06023},
+  year={2026}
+}
+
+@article{xia2024,
+  title={Prediction aided by surrogate training},
+  author={Xia, Eric and Wainwright, Martin J},
+  journal={arXiv preprint arXiv:2412.09364},
+  year={2024}
+}
+
+@inproceedings{shi2026coupled,
+  title     = {Coupled Training with Privileged Information and Unlabeled Data},
+  author    = {Shi, Jiahao and Hagrass, Omar and Klusowski, Jason M.},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2026},
+  note      = {arXiv:2605.23268, doi:10.48550/arXiv.2605.23268}
+}
+
+% ------------------------------------------------- prediction-powered inference
+@article{angelopoulos2023,
+  title={{PPI++}: Efficient prediction-powered inference},
+  author={Angelopoulos, Anastasios N and Duchi, John C and Zrnic, Tijana},
+  journal={arXiv preprint arXiv:2311.01453},
+  year={2023}
+}
+
+% ------------------------------------------------------------------- datasets
+
+@inproceedings{anguita2013,
+  title={A public domain dataset for human activity recognition using smartphones},
+  author={Anguita, Davide and Ghio, Alessandro and Oneto, Luca and Parra, Xavier and Reyes-Ortiz, Jorge Luis and others},
+  booktitle={ESANN},
+  volume={3},
+  number={1},
+  pages={3--4},
+  year={2013}
+}
+
+@article{livingstone2018,
+  title={The {Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS)}: A dynamic, multimodal set of facial and vocal expressions in {North American English}},
+  author={Livingstone, Steven R and Russo, Frank A},
+  journal={PLoS ONE},
+  volume={13},
+  number={5},
+  pages={e0196391},
+  year={2018},
+  publisher={Public Library of Science San Francisco, CA USA}
+}
+
+@inproceedings{silberman2012,
+  title={Indoor segmentation and support inference from rgbd images},
+  author={Silberman, Nathan and Hoiem, Derek and Kohli, Pushmeet and Fergus, Rob},
+  booktitle={European conference on computer vision},
+  pages={746--760},
+  year={2012},
+  organization={Springer}
+}
+
+@inproceedings{chen2020,
+  title={Vggsound: A large-scale audio-visual dataset},
+  author={Chen, Honglie and Xie, Weidi and Vedaldi, Andrea and Zisserman, Andrew},
+  booktitle={ICASSP 2020-2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  pages={721--725},
+  year={2020},
+  organization={IEEE}
+}
+
+@article{johnson2019,
+  title={{MIMIC-CXR}, a de-identified publicly available database of chest radiographs with free-text reports},
+  author={Johnson, Alistair EW and Pollard, Tom J and Berkowitz, Seth J and Greenbaum, Nathaniel R and Lungren, Matthew P and Deng, Chih-ying and Mark, Roger G and Horng, Steven},
+  journal={Scientific data},
+  volume={6},
+  number={1},
+  pages={317},
+  year={2019},
+  publisher={Nature Publishing Group UK London}
+}
+
+@article{Tsanas2010Accurate,
+  author  = {Tsanas, Athanasios and Little, Max A. and McSharry, Patrick E. and Ramig, Lorraine O.},
+  title   = {Accurate telemonitoring of {Parkinson's} disease progression by noninvasive speech tests},
+  journal = {IEEE Transactions on Biomedical Engineering},
+  year    = {2010},
+  volume  = {57},
+  number  = {4},
+  pages   = {884--893},
+  month   = apr,
+  doi     = {10.1109/TBME.2009.2036000},
+  pmid    = {19932995}
+}
+
+@inproceedings{deng2009,
+  title={Imagenet: A large-scale hierarchical image database},
+  author={Deng, Jia and Dong, Wei and Socher, Richard and Li, Li-Jia and Li, Kai and Fei-Fei, Li},
+  booktitle={2009 IEEE conference on computer vision and pattern recognition},
+  pages={248--255},
+  year={2009},
+  organization={Ieee}
+}
+
+@inproceedings{he2016,
+  title={Deep residual learning for image recognition},
+  author={He, Kaiming and Zhang, Xiangyu and Ren, Shaoqing and Sun, Jian},
+  booktitle={Proceedings of the IEEE conference on computer vision and pattern recognition},
+  pages={770--778},
+  year={2016}
+}
+
+@inproceedings{zheng2024,
+  title={Knowledge distillation based on transformed teacher matching},
+  author={Zheng, Kaixiang and Yang, En-Hui},
+  booktitle={International Conference on Learning Representations},
+  volume={2024},
+  pages={44963--44979},
+  year={2024}
+}
+
+@article{bassam2025,
+  title={{PLD}: A choice-theoretic list-wise knowledge distillation},
+  author={Bassam, Ejafa and Zhu, Dawei and Bian, Kaigui},
+  journal={Advances in Neural Information Processing Systems},
+  volume={38},
+  pages={136090--136112},
+  year={2026}
+}
+
+@inproceedings{xue2023modality,
+  title     = {The Modality Focusing Hypothesis: Towards Understanding Crossmodal Knowledge Distillation},
+  author    = {Xue, Zihui and Gao, Zhengqi and Ren, Sucheng and Zhao, Hang},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2023},
+  doi       = {10.48550/arXiv.2206.06487}
+}
+
+@article{tan2024,
+  title={Improving knowledge distillation with a customized teacher},
+  author={Tan, Chao and Liu, Jie},
+  journal={IEEE Transactions on Neural Networks and Learning Systems},
+  volume={35},
+  number={2},
+  pages={2290--2299},
+  year={2022},
+  publisher={IEEE}
+}
+
+@inproceedings{das2023understanding,
+  title={Understanding self-distillation in the presence of label noise},
+  author={Das, Rudrajit and Sanghavi, Sujay},
+  booktitle={International Conference on Machine Learning},
+  pages={7102--7140},
+  year={2023},
+  organization={PMLR}
+}
+
+@article{borup2021even,
+  title={Even your teacher needs guidance: Ground-truth targets dampen regularization imposed by self-distillation},
+  author={Borup, Kenneth and Andersen, Lars N},
+  journal={Advances in Neural Information Processing Systems},
+  volume={34},
+  pages={5316--5327},
+  year={2021}
+}
+@article{tran2026cross,
+  title={Cross-Modal Knowledge Distillation without Paired Data: Theoretical Foundation and Algorithm},
+  author={Tran, Trong Khiem and Chu, Anh Duc and Pham, Quang Hung and Nguyen, Phi Le and Hoang, Trong Nghia},
+  journal={arXiv preprint arXiv:2606.10504},
+  year={2026}
+}
+
+@article{tran2026rethinking,
+  title={Rethinking cross-modal fine-tuning: Optimizing the interaction between feature alignment and target fitting},
+  author={Tran, Trong Khiem and Dao, Manh Cuong and Nguyen, Phi Le and Truong, Thao Nguyen and Hoang, Trong Nghia},
+  journal={arXiv preprint arXiv:2601.18231},
+  year={2026}
+}
+
+@article{green1991james,
+  title={A {James-Stein} type estimator for combining unbiased and possibly biased estimators},
+  author={Green, Edwin J and Strawderman, William E},
+  journal={Journal of the American Statistical Association},
+  volume={86},
+  number={416},
+  pages={1001--1006},
+  year={1991},
+  publisher={Taylor \& Francis}
+}
+
+@article{rabinowicz2022cross,
+  title={Cross-validation for correlated data},
+  author={Rabinowicz, Assaf and Rosset, Saharon},
+  journal={Journal of the American Statistical Association},
+  volume={117},
+  number={538},
+  pages={718--731},
+  year={2022},
+  publisher={Taylor \& Francis}
+}
+
+@inproceedings{reiss2012creating,
+  title={Creating and benchmarking a new dataset for physical activity monitoring},
+  author={Reiss, Attila and Stricker, Didier},
+  booktitle={Proceedings of the 5th international conference on pervasive technologies related to assistive environments},
+  pages={1--8},
+  year={2012}
+}
+
+@article{reiss2019deep,
+  title={Deep {PPG}: Large-scale heart rate estimation with convolutional neural networks},
+  author={Reiss, Attila and Indlekofer, Ina and Schmidt, Philip and Van Laerhoven, Kristof},
+  journal={Sensors},
+  volume={19},
+  number={14},
+  pages={3079},
+  year={2019},
+  publisher={MDPI}
+}
+
+@article{jo2026whether,
+  title={Whether to Distill Across Modalities: An Exact Gain Identity and a Decision Rule},
+  author={Jo, Dae Ung and Um, Daeho},
+  journal={arXiv preprint arXiv:2612.33771},
+  year={2026}
+}
+
+@article{wolpert1992stacked,
+  title={Stacked generalization},
+  author={Wolpert, David H},
+  journal={Neural networks},
+  volume={5},
+  number={2},
+  pages={241--259},
+  year={1992},
+  publisher={Elsevier}
+}
+
+@article{breiman1996stacked,
+  title={Stacked regressions},
+  author={Breiman, Leo},
+  journal={Machine learning},
+  volume={24},
+  number={1},
+  pages={49--64},
+  year={1996},
+  publisher={Springer}
+}
+
+@article{ren2025cross,
+  title={Cross-validation approaches for multi-study predictions},
+  author={Ren, Boyu and Patil, Prasad and Dominici, Francesca and Parmigiani, Giovanni and Trippa, Lorenzo},
+  journal={Electronic Journal of Statistics},
+  volume={19},
+  number={2},
+  pages={4914--4938},
+  year={2025},
+  publisher={The Institute of Mathematical Statistics and the Bernoulli Society}
+}
+
+@article{saeb2017need,
+  title={The need to approximate the use-case in clinical machine learning},
+  author={Saeb, Sohrab and Lonini, Luca and Jayaraman, Arun and Mohr, David C and Kording, Konrad P},
+  journal={GigaScience},
+  volume={6},
+  number={5},
+  pages={gix019},
+  year={2017},
+  publisher={Oxford University Press}
+}
+
+@article{chan2024capture,
+  title={{CAPTURE-24}: A large dataset of wrist-worn activity tracker data collected in the wild for human activity recognition},
+  author={Chan, Shing and Hang, Yuan and Tong, Catherine and Acquah, Aidan and Schonfeldt, Abram and Gershuny, Jonathan and Doherty, Aiden},
+  journal={Scientific Data},
+  volume={11},
+  number={1},
+  pages={1135},
+  year={2024},
+  publisher={Nature Publishing Group UK, London}
+}
+
+@article{abbaspourazad2024wearable,
+  title={Wearable accelerometer foundation models for health via knowledge distillation},
+  author={Abbaspourazad, Salar and Mishra, Anshuman and Futoma, Joseph and Miller, Andrew C and Shapiro, Ian},
+  journal={arXiv preprint arXiv:2412.11276},
+  year={2024}
+}
+
+@article{wu2026teaching,
+  title={Teaching {PPG} How not Who: Fixed-Effects Distillation from {ECG}},
+  author={Wu, Zhongli and Gao, Zhuangzhi and Wang, Yuankai and Lip, Gregory YH and Kirmani, Bilal H and Zheng, Yalin},
+  journal={arXiv preprint arXiv:2610.10662},
+  year={2026}
+}
+
+@article{yang2022toward,
+  title={Toward understanding privileged features distillation in learning-to-rank},
+  author={Yang, Shuo and Sanghavi, Sujay and Rahmanian, Holakou and Bakus, Jan and SVN, Vishwanathan},
+  journal={Advances in Neural Information Processing Systems},
+  volume={35},
+  pages={26658--26670},
+  year={2022}
+}
+
+@inproceedings{radford2021learning,
+  title     = {Learning Transferable Visual Models From Natural Language Supervision},
+  author    = {Radford, Alec and Kim, Jong Wook and Hallacy, Chris and Ramesh, Aditya and Goh, Gabriel and Agarwal, Sandhini and Sastry, Girish and Askell, Amanda and Mishkin, Pamela and Clark, Jack and Krueger, Gretchen and Sutskever, Ilya},
+  booktitle = {Proceedings of the 38th International Conference on Machine Learning},
+  pages     = {8748--8763},
+  year      = {2021},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {139},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v139/radford21a/radford21a.pdf}
+}
+
+@article{sellergren2025medgemma,
+  title={{MedGemma} technical report},
+  author={Sellergren, Andrew and Kazemzadeh, Sahar and Jaroensri, Tiam and Kiraly, Atilla and Traverse, Madeleine and Kohlberger, Timo and Xu, Shawn and Jamil, Fayaz and Hughes, C{\'\i}an and Lau, Charles and others},
+  journal={arXiv preprint arXiv:2507.05201},
+  year={2025}
+}
+
+@inproceedings{alsentzer2019publicly,
+  title={Publicly available clinical {BERT} embeddings},
+  author={Alsentzer, Emily and Murphy, John and Boag, William and Weng, Wei-Hung and Jindi, Di and Naumann, Tristan and McDermott, Matthew},
+  booktitle={Proceedings of the 2nd clinical natural language processing workshop},
+  pages={72--78},
+  year={2019}
+}
+
+@inproceedings{li2025mst,
+  title={{MST-Distill}: Mixture of specialized teachers for cross-modal knowledge distillation},
+  author={Li, Hui and Yang, Pengfei and Chen, Juanyang and Dong, Le and Chen, Yanxin and Wang, Quan},
+  booktitle={Proceedings of the 33rd ACM International Conference on Multimedia},
+  pages={1588--1597},
+  year={2025}
+}
+
+@article{breiman2001random,
+  title={Random forests},
+  author={Breiman, Leo},
+  journal={Machine learning},
+  volume={45},
+  number={1},
+  pages={5--32},
+  year={2001},
+  publisher={Springer}
+}
+
+@inproceedings{huo2024c,
+  title={{C$^2$KD}: Bridging the modality gap for cross-modal knowledge distillation},
+  author={Huo, Fushuo and Xu, Wenchao and Guo, Jingcai and Wang, Haozhao and Guo, Song},
+  booktitle={2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages={16006--16015},
+  year={2024},
+  organization={IEEE}
+}
+
+@article{chen2015data,
+  title={Data enriched linear regression},
+  author={Chen, Aiyou and Owen, Art B and Shi, Minghui},
+  journal={Electronic Journal of Statistics},
+  volume={9},
+  number={1},
+  pages={1078--1112},
+  year={2015}
+}
+
+@article{li2022transfer,
+  title={Transfer learning for high-dimensional linear regression: Prediction, estimation and minimax optimality},
+  author={Li, Sai and Cai, T Tony and Li, Hongzhe},
+  journal={Journal of the Royal Statistical Society Series B: Statistical Methodology},
+  volume={84},
+  number={1},
+  pages={149--173},
+  year={2022},
+  publisher={Oxford University Press}
+}
